@@ -1,4 +1,4 @@
-# Learning English Verbs
+# Learning English
 
 Web application for learning English built with Nuxt 3.
 
